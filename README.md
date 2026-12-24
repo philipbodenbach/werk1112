@@ -5,11 +5,12 @@
 </p>
 
 Werk1112 is a local-first, multimodal inference runtime and router written in
-Rust. Developers use one CLI and HTTP service for text, image, video and audio
-workflows across compatible backends. Werk discovers models, selects an
-executable backend and runs requests through the runtimes available on your
-hardware. Local execution supports digital sovereignty by letting teams run
-compatible inference on infrastructure they control.
+Rust. Developers use one CLI and HTTP service, with OpenAI- and
+Anthropic-compatible API subsets, for text, image, video and audio workflows
+across compatible backends such as llama.cpp, MLX and vLLM. Werk discovers
+models, selects an executable backend and runs requests through the runtimes
+available on your hardware. Local execution supports digital sovereignty by
+letting teams run compatible inference on infrastructure they control.
 
 Documented paths include Apple Silicon, NVIDIA CUDA and AMD Strix Halo;
 see the [platform overview](#platform-overview) for requirements and validation
@@ -17,7 +18,8 @@ limits. Optional hosted adapters connect to external providers and remain subjec
 to their access requirements and costs.
 
 [Install](#install) · [Quick start](#quick-start) · [HTTP service](#http-service) ·
-[Documentation](#documentation)
+[Documentation](#documentation) ·
+[Lab: experiments and tutorials](https://philipbodenbach.de/en/lab/)
 
 ## Why Werk1112?
 
@@ -190,8 +192,9 @@ For digital sovereignty initiatives, the documented API subsets let existing
 compatible clients connect to a self-operated Werk service.
 [Tool calling](docs/tool-calling.md) exposes model-requested calls and explicit
 media tool invocation; model compliance remains separate from adapter capability.
-Werk remains an inference runtime/router; client applications own agent loops
-and workflow execution.
+Werk remains an inference runtime/router; client applications, such as the
+[werkWorker](https://github.com/philipbodenbach/werkWorker) agent engine, own
+agent loops and workflow execution.
 
 ## Performance examples
 
